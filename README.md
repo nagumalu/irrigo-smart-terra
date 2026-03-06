@@ -1,1 +1,1 @@
-# irrigo-smart-terra
+# agri-smart-terra
